@@ -1,0 +1,11 @@
+{
+  "name": "agent-security-guardrails-lab",
+  "version": "1.0.0",
+  "description": "Laboratório didático de guardrails de segurança, menor privilégio, aprovação humana e auditoria para agentes com ferramentas.",
+  "main": "src/agentSimulator.js",
+  "scripts": {
+    "start": "node examples/scenarios.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
